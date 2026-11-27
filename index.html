@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VEILMARK — Private Data Sanitizer</title>
+  <meta name="description" content="Secure, browser-based PII detection, redaction, and pseudonymization tool. Zero data leaves your device.">
+  <link rel="stylesheet" href="style.css?v=reference-ui-1">
+</head>
+<body>
+
+  <div class="site-shell">
+  <!-- Reference-inspired security navigation -->
+  <header class="app-header" role="banner">
+    <a class="brand-wrapper" href="#top" aria-label="VEILMARK home">
+      <span class="brand-icon" aria-hidden="true"><svg viewBox="0 0 32 32" fill="none"><path d="M16 3 27 7v8c0 7.4-4.6 12.1-11 14-6.4-1.9-11-6.6-11-14V7l11-4Z" fill="currentColor"/><path d="m11 16 3.2 3.2 7-7" stroke="#071744" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-copy"><span class="brand-title">VEILMARK</span><span class="brand-subtitle">PRIVATE DATA SANITIZER</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Main navigation"><a href="#workspace">PLATFORM</a><a href="#statsBar">AI INSIGHTS</a><a href="#modeGroupLabel">CAMPAIGNS</a><a href="#auditLog">ANALYTICS</a></nav>
+    <div class="header-actions"><button id="btnRulesModal" class="contact-button" aria-haspopup="dialog" aria-expanded="false">HOW IT WORKS <span aria-hidden="true">↗</span></button><button id="btnThemeToggle" class="btn btn-secondary btn-icon-only theme-button" aria-label="Toggle dark/light theme" title="Toggle theme">◐</button></div>
+  </header>
+
+  <!-- Main Work Area -->
+  <main class="main-content" role="main" id="top">
+    <section class="hero-grid" aria-label="Private data sanitization introduction">
+      <aside class="hero-side"><div class="hero-side-top"><span class="signal-line"></span><span>SECURE BY DESIGN</span></div><div class="hero-stat"><strong>100<span>%</span></strong><p>LOCAL PROCESSING<br>ZERO SERVER CALLS</p></div><div class="hero-side-bottom"><span class="hero-mini-icon">✳</span><div><b>YOUR TEXT STAYS HERE</b><small>Nothing leaves your browser.</small></div></div></aside>
+      <div class="hero-main"><div class="hero-copy"><div class="hero-eyebrow"><span class="live-dot"></span> PRIVATE BY DESIGN · READY IN SECONDS</div><h1>STRONGER<br>DATA. SAFER<br><span>SHARING.</span></h1><p>Detect sensitive information and make every document safer to share. Your data stays on this device.</p><a class="hero-cta" href="#workspace">START SANITIZING <span aria-hidden="true">→</span></a></div>
+        <div class="hero-art" aria-hidden="true"><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div><div class="art-grid"></div>
+          <svg viewBox="0 0 500 500" role="presentation"><defs><radialGradient id="glow" cx="50%" cy="44%"><stop offset="0" stop-color="#176dff" stop-opacity=".7"/><stop offset="1" stop-color="#081743" stop-opacity="0"/></radialGradient><linearGradient id="hood" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c9e9ff"/><stop offset=".42" stop-color="#377cff"/><stop offset="1" stop-color="#101a65"/></linearGradient><linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0c73ff"/><stop offset="1" stop-color="#09204d"/></linearGradient></defs><circle cx="270" cy="240" r="235" fill="url(#glow)"/><path d="M97 425c10-82 45-137 105-159l22-58h101l24 58c61 21 96 77 107 159H97Z" fill="url(#hood)" opacity=".92"/><path d="M165 200c-7-89 35-151 104-151s111 62 104 151l-20 89c-20 41-52 67-84 67s-64-26-84-67l-20-89Z" fill="#101b57" stroke="#6db9ff" stroke-width="5"/><path d="M194 191c2-59 30-100 75-100s73 41 75 100l-13 80c-15 31-39 51-62 51s-47-20-62-51l-13-80Z" fill="#050c33"/><path d="M209 218h45m29 0h43" stroke="#fb45df" stroke-width="9" stroke-linecap="round"/><path d="M257 218h25" stroke="#9bcfff" stroke-width="5"/><path d="M253 250h28m-20 24h20" stroke="#328bff" stroke-width="4" stroke-linecap="round" opacity=".8"/><path d="m103 410 100-69h130l117 69-35 31H129l-26-31Z" fill="url(#screen)" stroke="#63bcff" stroke-width="3" opacity=".95"/><path d="m155 408 66-40h91l69 40-25 15H180l-25-15Z" fill="#08102d" stroke="#327cff" stroke-width="2"/><path d="M233 390h69" stroke="#33d9ff" stroke-width="3" stroke-linecap="round"/><circle cx="268" cy="390" r="4" fill="#fb45df"/></svg><div class="art-caption"><span class="caption-pulse"></span> PRIVACY ENGINE <b>ACTIVE</b></div></div><div class="hero-bottom-rule"><span>LOCAL-FIRST SECURITY</span><span>01 — 06 PII CATEGORIES</span></div>
+      </div>
+    </section>
+    <section class="trust-strip" aria-label="Privacy features"><div class="trust-lead"><span class="trust-lock">◇</span><div><b>BUILT FOR PRIVATE WORKFLOWS</b><small>Secure your text before you share it.</small></div></div><div class="trust-item"><i>01</i> Runs in your browser</div><div class="trust-item"><i>02</i> No cloud upload</div><div class="trust-item"><i>03</i> Six PII categories</div></section>
+
+    <!-- Privacy Banner -->
+    <section class="notice-banner" aria-label="Local security notice">
+      <div>
+        <p>
+          <strong>All processing stays on your device:</strong> Text reading, regex classification, Luhn credit card validation, Verhoeff checksums, redaction, and file downloads execute exclusively inside your browser's JavaScript sandbox. No data is ever transmitted across the network.
+        </p>
+      </div>
+      <div style="flex-shrink: 0;">
+        <span style="font-size: 0.8rem; font-weight: 700; color: #34d399;">✓ Air-gap / Offline Ready</span>
+      </div>
+    </section>
+
+    <!-- Controls & Toolbar -->
+    <section class="toolbar-card" id="workspace" aria-label="Sanitization controls and actions">
+      <div class="toolbar-row">
+        
+        <!-- Redaction Mode Tabs -->
+        <div class="tool-group">
+          <span class="tool-label" id="modeGroupLabel">Redaction Mode:</span>
+          <div class="mode-toggle-group" role="radiogroup" aria-labelledby="modeGroupLabel">
+            <button class="mode-tab active" data-mode="full" role="radio" aria-checked="true" id="tabModeFull">
+              <span>⬛ Full Mask</span>
+              <span style="font-size: 0.72rem; opacity: 0.8;">[REDACTED]</span>
+            </button>
+            <button class="mode-tab" data-mode="partial" role="radio" aria-checked="false" id="tabModePartial">
+              <span>✂️ Partial Mask</span>
+              <span style="font-size: 0.72rem; opacity: 0.8;">•••• 1234</span>
+            </button>
+            <button class="mode-tab" data-mode="pseudo" role="radio" aria-checked="false" id="tabModePseudo">
+              <span>🏷️ Consistent Pseudonym</span>
+              <span style="font-size: 0.72rem; opacity: 0.8;">EMAIL_01</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Sample Loaders & Reset -->
+        <div class="tool-group">
+          <span class="tool-label">Sample Data:</span>
+          <button id="btnLoadSampleText" class="btn btn-secondary" title="Load sample support ticket with all 6 PII types and repeats">
+            <span>📄 Load Sample Text</span>
+          </button>
+          <button id="btnLoadSampleCsv" class="btn btn-secondary" title="Load sample CSV customer export">
+            <span>📊 Load Sample CSV</span>
+          </button>
+          <button id="btnClearInput" class="btn btn-outline" title="Clear current input and reset session">
+            <span>🗑️ Clear</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- File Upload & Mode Subheading -->
+      <div class="toolbar-row" style="border-top: 1px solid var(--border-color); padding-top: 0.75rem;">
+        
+        <div class="tool-group">
+          <span class="tool-label">Upload File:</span>
+          <div class="upload-btn-wrapper">
+            <button class="btn btn-secondary" type="button">
+              <span>📂 Browse .txt or .csv</span>
+            </button>
+            <input type="file" id="fileUploadInput" accept=".txt,.csv,text/plain,text/csv" aria-label="Upload text or CSV file">
+          </div>
+          <span id="fileUploadInfo" class="pane-meta">Supported: .txt, .csv (UTF-8, max 10MB)</span>
+        </div>
+
+        <div class="tool-group">
+          <button id="btnSyncScrollToggle" class="btn btn-outline" aria-pressed="true" title="Synchronize scrolling between original and sanitized panes">
+            <span>🔗 Sync Scroll: ON</span>
+          </button>
+          <button id="btnSessionReset" class="btn btn-outline" title="Reset pseudonym numbers (resets EMAIL_01, etc.)">
+            <span>🔄 Reset Session Pseudonyms</span>
+          </button>
+        </div>
+
+      </div>
+
+      <!-- Real-Time Category Stats Bar -->
+      <div class="stats-bar" role="region" aria-label="Detections by category" id="statsBar">
+        <div class="stat-chip stat-chip-total" id="chipTotal">
+          <span>Detections:</span>
+          <span id="countTotal" style="font-size: 0.95rem;">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipEmail">
+          <span class="stat-dot" style="background-color: var(--color-email);"></span>
+          <span>Emails:</span>
+          <span id="countEmail">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipPhone">
+          <span class="stat-dot" style="background-color: var(--color-phone);"></span>
+          <span>Phones:</span>
+          <span id="countPhone">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipCard">
+          <span class="stat-dot" style="background-color: var(--color-card);"></span>
+          <span>Credit Cards:</span>
+          <span id="countCard">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipPAN">
+          <span class="stat-dot" style="background-color: var(--color-pan);"></span>
+          <span>PANs:</span>
+          <span id="countPAN">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipAadhaar">
+          <span class="stat-dot" style="background-color: var(--color-aadhaar);"></span>
+          <span>Aadhaars:</span>
+          <span id="countAadhaar">0</span>
+        </div>
+
+        <div class="stat-chip" id="chipIP">
+          <span class="stat-dot" style="background-color: var(--color-ip);"></span>
+          <span>IPs:</span>
+          <span id="countIP">0</span>
+        </div>
+
+        <div style="margin-left: auto; font-size: 0.75rem; color: var(--text-muted);" id="overlapStatus">
+          ✓ Overlap protection active
+        </div>
+      </div>
+    </section>
+
+    <!-- Side-by-Side Split View -->
+    <div class="split-view-container">
+
+      <!-- Left Pane: Original Input -->
+      <section class="pane-card" aria-label="Original Document Pane">
+        <div class="pane-header">
+          <div class="pane-title-group">
+            <h2 class="pane-title">Original Text</h2>
+            <span class="pane-meta" id="originalCharCount">0 characters • 0 lines</span>
+          </div>
+          <div class="pane-controls">
+            <button id="btnToggleOriginalView" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.35rem 0.65rem;" title="Toggle between raw editor and interactive detection highlight view">
+              👁️ View Highlights
+            </button>
+          </div>
+        </div>
+
+        <div class="pane-body" id="originalPaneBody">
+          <!-- Textarea Editor for user typing / pasting -->
+          <textarea id="originalInput" class="code-editor" placeholder="Paste sensitive text here, or drag & drop a .txt/.csv file...&#10;&#10;Try clicking 'Load Sample Text' above to test all 6 PII categories with repeated values!" spellcheck="false" aria-label="Original text input editor"></textarea>
+          
+          <!-- Interactive Highlight View overlay -->
+          <div id="originalHighlightView" class="highlight-view" style="display: none;" aria-label="Original text with highlighted PII detections"></div>
+
+          <!-- Drag and Drop overlay -->
+          <div class="drop-overlay" id="dropOverlay">
+            <div style="font-size: 2.5rem;">📂</div>
+            <p style="font-weight: 700; font-size: 1.1rem; color: #ffffff;">Drop your .txt or .csv file here</p>
+            <p style="font-size: 0.85rem; color: var(--text-secondary);">Files are read purely locally into memory</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Right Pane: Sanitized Result -->
+      <section class="pane-card" aria-label="Sanitized Result Pane">
+        <div class="pane-header">
+          <div class="pane-title-group">
+            <h2 class="pane-title">Sanitized View</h2>
+            <span class="pane-meta" id="sanitizedCharCount">0 characters</span>
+          </div>
+          <div class="pane-controls">
+            <button id="btnToggleSanitizedView" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.35rem 0.65rem;" title="Toggle between clean plain text and highlighted redaction badges">
+              👁️ View Badges
+            </button>
+            <button id="btnCopySanitized" class="btn btn-secondary" style="font-size: 0.75rem; padding: 0.35rem 0.65rem;" title="Copy sanitized output to clipboard">
+              📋 Copy
+            </button>
+            <button id="btnDownloadSanitized" class="btn btn-primary" style="font-size: 0.75rem; padding: 0.35rem 0.65rem;" title="Download sanitized result as file">
+              💾 Download
+            </button>
+          </div>
+        </div>
+
+        <div class="pane-body" id="sanitizedPaneBody">
+          <!-- Plain text view of sanitized output -->
+          <textarea id="sanitizedOutput" class="code-editor" readonly placeholder="Sanitized result will appear here in real time as you type or change redaction modes..." spellcheck="false" aria-label="Sanitized text output"></textarea>
+          
+          <!-- Highlighted badges view for sanitized output -->
+          <div id="sanitizedHighlightView" class="highlight-view" style="display: none;" aria-label="Sanitized text with redaction tokens highlighted"></div>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- Activity & Audit Log (Zero Leak Guarantee) -->
+    <section class="log-card" id="auditLog" aria-label="Audit activity log">
+      <div class="log-header">
+        <div class="log-title-group">
+          <span style="font-size: 1.1rem;" aria-hidden="true">📜</span>
+          <h2 class="log-title">Privacy-Safe Activity Log</h2>
+          <span class="log-privacy-guarantee">✓ Zero-Leak Guarantee: Never logs sensitive data or file contents</span>
+        </div>
+        <button id="btnClearLog" class="btn btn-outline" style="font-size: 0.75rem; padding: 0.25rem 0.55rem;">
+          Clear Log
+        </button>
+      </div>
+      <div class="log-terminal" id="logTerminal" role="log" aria-live="polite">
+        <!-- Log entries injected dynamically -->
+      </div>
+    </section>
+
+  </main>
+
+  </div>
+
+  <!-- Modal: Detection Rules & Limitations -->
+  <div class="modal-backdrop" id="rulesModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-window">
+      <div class="modal-header">
+        <h2 class="modal-title" id="modalTitle">PII Detection Specifications &amp; Limitations</h2>
+        <button class="btn btn-outline btn-icon-only" id="btnCloseModal" aria-label="Close dialog">✕</button>
+      </div>
+      <div class="modal-body">
+        <p>
+          VEILMARK uses deterministic, format-aware regular expressions, Luhn checksum validation, and UIDAI Verhoeff algorithm verification to detect and sanitize high-risk personal identifiers.
+        </p>
+
+        <h3>Supported Categories &amp; Match Specifications</h3>
+        <table class="spec-table">
+          <thead>
+            <tr>
+              <th>Category</th>
+              <th>Pattern &amp; Formatting Criteria</th>
+              <th>Validation / False-Positive Safeguards</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Credit Card</strong></td>
+              <td>13 to 19 digits. Formatted with spaces (<code>4532 0151 1283 0366</code>), dashes, or continuous.</td>
+              <td><strong>Luhn Algorithm verification</strong> required. Random 16-digit numbers that fail Luhn are ignored.</td>
+            </tr>
+            <tr>
+              <td><strong>Email Address</strong></td>
+              <td>RFC 5322 compatible (<code>name@domain.tld</code>).</td>
+              <td>Boundary-aware; strips trailing punctuation (e.g. periods ending a sentence).</td>
+            </tr>
+            <tr>
+              <td><strong>IP Address</strong></td>
+              <td>IPv4 (<code>192.168.1.1</code>) and IPv6 (standard 8-group or compressed <code>::</code>).</td>
+              <td>Guards against version numbers (e.g. <code>v1.2.3.4</code>) and file paths.</td>
+            </tr>
+            <tr>
+              <td><strong>Indian PAN</strong></td>
+              <td>10 alphanumeric characters (<code>[A-Z]{5}[0-9]{4}[A-Z]</code>).</td>
+              <td>Strict word boundary matching. Supports standard 4th character designations (Individual P, Company C, etc.).</td>
+            </tr>
+            <tr>
+              <td><strong>Aadhaar Number</strong></td>
+              <td>12-digit Indian National ID. Formatted as 4-4-4 (<code>2345 6789 0120</code>) or continuous.</td>
+              <td>Verhoeff checksum checked. First digit must be 2-9 according to UIDAI specs. Continuous numbers require Verhoeff check.</td>
+            </tr>
+            <tr>
+              <td><strong>Phone Number</strong></td>
+              <td>Indian (+91, 10-digit mobile starting with 6-9) and International formats (E.164, US <code>+1 (555) 019-2834</code>).</td>
+              <td>Digit-count bounded (10-15 digits). Protected against dates (e.g. <code>2026-11-27</code>) and short numbers.</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <h3>Deterministic Overlap Resolution</h3>
+        <p>
+          When multiple patterns match overlapping spans (e.g. a 16-digit credit card containing what might look like a 10-digit phone number, or an IP address inside a query string), VEILMARK applies deterministic resolution:
+        </p>
+        <ul style="padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.25rem;">
+          <li>Matches are sorted by starting position, followed by longest span length.</li>
+          <li>Priority order: Credit Card (Luhn confirmed) &gt; Email &gt; IP Address &gt; PAN &gt; Aadhaar &gt; Phone.</li>
+          <li>Overlapping candidates are filtered out greedily, ensuring <strong>each character is redacted at most once</strong>.</li>
+        </ul>
+
+        <h3>Known Limitations</h3>
+        <ul style="padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.25rem;">
+          <li><strong>Spelled-out Numbers:</strong> Phonetic or written numbers (e.g. "plus nine one nine eight seven...") are not covered.</li>
+          <li><strong>Non-standard IDs:</strong> Driver's licenses or foreign national IDs with highly variable state formats require custom rules.</li>
+          <li><strong>Handwritten / OCR artefacts:</strong> Typos in credit card numbers will fail Luhn validation and intentionally won't be masked.</li>
+        </ul>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" id="btnModalAcknowledge">Got it</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="sanitizer.js"></script>
+  <script src="samples.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
